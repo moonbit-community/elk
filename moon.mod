@@ -9,7 +9,3 @@ keywords = [ "elk", "layout", "graph", "moonbit", "autolayout" ]
 repository = "https://github.com/moonbit-community/elk"
 
 description = "ELK graph auto-layout implementation in Moonbit, supporting layered/fixed/force algorithms."
-
-options(
-  homepage: "https://mooncakes.io/docs/0Ayachi0/elk",
-)
